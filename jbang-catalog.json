@@ -1,0 +1,9 @@
+{
+  "aliases": {
+    "jstarter": {
+      "script-ref": "https://dl.flowlogix.com/releases/jstarter/0.5.6/jstarter-0.5.6.jar",
+      "description": "Java and Jakarta EE project starter by Flow Logix",
+      "java": "25+"
+    }
+  }
+}
